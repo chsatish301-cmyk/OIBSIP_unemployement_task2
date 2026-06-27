@@ -1,0 +1,15 @@
+Dataset Shape:
+(768, 7)
+
+Columns:
+['Region', ' Date', ' Frequency', ' Estimated Unemployment Rate (%)', ' Estimated Employed', ' Estimated Labour Participation Rate (%)', 'Area']
+
+Missing Values:
+Region                                      28
+ Date                                       28
+ Frequency                                  28
+ Estimated Unemployment Rate (%)            28
+ Estimated Employed                         28
+ Estimated Labour Participation Rate (%)    28
+Area                                        28
+dtype: int64

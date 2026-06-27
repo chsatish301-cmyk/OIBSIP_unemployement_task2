@@ -1,0 +1,15 @@
+Unemployment Analysis Completed Successfully
+
+Top 10 Highest Unemployment Regions:
+Region
+Tripura             28.350357
+Haryana             26.283214
+Jharkhand           20.585000
+Bihar               18.918214
+Himachal Pradesh    18.540357
+Delhi               16.495357
+Jammu & Kashmir     16.188571
+Chandigarh          15.991667
+Rajasthan           14.058214
+Uttar Pradesh       12.551429
+Name: Estimated Unemployment Rate, dtype: float64
